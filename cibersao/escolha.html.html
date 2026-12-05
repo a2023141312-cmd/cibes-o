@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cibersão — Escolha</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="fundo-bliss pagina-janela-centrada">
+  <main>
+    <section class="janela janela-documentos" aria-labelledby="titulo-doc">
+      <header class="barra-janela">
+        <span id="titulo-doc">📁 Documentos</span>
+        <a href="situacoes.html" class="btn-fechar" aria-label="Fechar e voltar ao menu principal">✕</a>
+      </header>
+      <nav class="menu-janela" aria-hidden="true"><span>Arquivo</span><span>Editar</span><span>Ver</span><span>Ajuda</span></nav>
+      <div class="breadcrumb">(C:) &gt; Documentos &gt; Palavra-passe</div>
+
+      <form id="form-escolha" class="form-escolha">
+        <p class="instrucao">Seleciona os elementos que vais incluir na tua nova palavra-passe</p>
+        <ul class="opcoes">
+          <li><label><input type="checkbox" name="op" value="A"><img src="img/ficheiros.png" alt="" onerror="this.style.display='none'"><span>"0000"</span></label></li>
+          <li><label><input type="checkbox" name="op" value="B"><img src="img/ficheiros.png" alt="" onerror="this.style.display='none'"><span>Símbolos</span></label></li>
+          <li><label><input type="checkbox" name="op" value="C"><img src="img/ficheiros.png" alt="" onerror="this.style.display='none'"><span>"Benfica"</span></label></li>
+          <li><label><input type="checkbox" name="op" value="D"><img src="img/ficheiros.png" alt="" onerror="this.style.display='none'"><span>Números</span></label></li>
+          <li><label><input type="checkbox" name="op" value="E"><img src="img/ficheiros.png" alt="" onerror="this.style.display='none'"><span>Nome</span></label></li>
+          <li><label><input type="checkbox" name="op" value="F"><img src="img/ficheiros.png" alt="" onerror="this.style.display='none'"><span>"Beyonce"</span></label></li>
+          <li><label><input type="checkbox" name="op" value="G"><img src="img/ficheiros.png" alt="" onerror="this.style.display='none'"><span>"1234"</span></label></li>
+          <li><label><input type="checkbox" name="op" value="H"><img src="img/ficheiros.png" alt="" onerror="this.style.display='none'"><span>Nome da mãe</span></label></li>
+          <li><label><input type="checkbox" name="op" value="I"><img src="img/ficheiros.png" alt="" onerror="this.style.display='none'"><span>Maiúsculas</span></label></li>
+          <li><label><input type="checkbox" name="op" value="J"><img src="img/ficheiros.png" alt="" onerror="this.style.display='none'"><span>Nome do gato</span></label></li>
+          <li><label><input type="checkbox" name="op" value="K"><img src="img/ficheiros.png" alt="" onerror="this.style.display='none'"><span>Minúsculas</span></label></li>
+          <li><label><input type="checkbox" name="op" value="L"><img src="img/ficheiros.png" alt="" onerror="this.style.display='none'"><span>"palavrapasse"</span></label></li>
+        </ul>
+        <div class="rodape-doc">
+          <span>12 objectos | 2,05MB</span>
+          <button type="submit" class="botao">Concluir</button>
+        </div>
+        <p id="aviso-escolha" class="aviso" role="alert"></p>
+      </form>
+    </section>
+  </main>
+  <script src="js/interacoes.js"></script>
+</body>
+</html>
