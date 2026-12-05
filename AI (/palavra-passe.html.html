@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cibersão — Palavra-passe</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="fundo-creme pagina-browser">
+  <main class="browser">
+    <header class="barra-browser">
+      <span class="seta">◀</span><span class="seta">▶</span>
+      <div class="url">https://tikokok.com/criarconta</div>
+      <span class="favorito">☆</span>
+      <a href="situacoes.html" class="btn-fechar" aria-label="Sair para o menu principal">✕</a>
+    </header>
+
+    <section class="site-tikokok">
+      <aside class="nota-lateral">
+        <header class="barra-nota">📝 Nova nota</header>
+        <p>Entraste numa nova rede social e precisas criar uma conta. Será que sabes como escolher uma palavra-passe segura? Clica no botão e testa</p>
+      </aside>
+
+      <div class="centro-tikokok">
+        <h1 class="logo-tikokok">T I K O K O K</h1>
+        <form class="form-registo" onsubmit="event.preventDefault(); window.location.href='escolha.html';">
+          <h2>Criar nova conta</h2>
+          <label for="user-tk">Nome de utilizador</label>
+          <input id="user-tk" type="text" value="Guest12200" readonly>
+          <label for="email-tk">Endereço de e-mail</label>
+          <input id="email-tk" type="email" value="guest12200@yahhoot.com" readonly>
+          <label for="pass-tk">Palavra-passe</label>
+          <button type="submit" id="pass-tk" class="botao">Criar palavra-passe</button>
+        </form>
+      </div>
+
+      <footer class="rodape-tikokok">
+        <a href="#">Sobre nós</a><a href="#">Contactos</a><a href="#">Blog</a><a href="#">Ajuda</a><a href="#">Privacidade</a>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>

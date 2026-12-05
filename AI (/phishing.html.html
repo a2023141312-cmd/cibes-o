@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cibersão — Phishing</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="fundo-creme pagina-browser">
+  <main class="browser">
+    <header class="barra-browser">
+      <span class="seta">◀</span><span class="seta">▶</span>
+      <div class="url">www.banc.xllv</div>
+      <span class="favorito">☆</span>
+      <a href="situacoes.html" class="btn-fechar" aria-label="Sair para o menu principal">✕</a>
+    </header>
+
+    <section class="janela-chat" aria-label="Chitchatroom">
+      <header class="topo-chat">
+        <nav class="icones-chat" aria-label="Ferramentas do chat">
+          <div><img src="img/adicionar.png" alt="" onerror="this.style.display='none'"><span>Adicionar</span></div>
+          <div><img src="img/ficheiros.png" alt="" onerror="this.style.display='none'"><span>Ficheiros</span></div>
+          <div><img src="img/voz.png" alt="" onerror="this.style.display='none'"><span>Voz</span></div>
+          <div><img src="img/atividades.png" alt="" onerror="this.style.display='none'"><span>Actividades</span></div>
+          <div><img src="img/jogos.png" alt="" onerror="this.style.display='none'"><span>Jogos</span></div>
+        </nav>
+        <div class="logo-chat">
+          <span>Chitchatroom</span>
+          <img src="img/chitchatroom.png" alt="" onerror="this.style.display='none'">
+        </div>
+      </header>
+
+      <div class="corpo-chat">
+        <div class="conversa">
+          <article class="mensagem-recebida" id="msg-recebida">
+            <p class="msg-cabeca">Para: User123465</p>
+            <p><strong>User123465:</strong> Foi registada uma compra no valor de 750,00 EUR, confirme o pagamento no seguinte link:
+              <a href="link-suspeito.html" class="link-suspeito">www.banc.xllv</a>
+            </p>
+          </article>
+
+          <div class="caixa-resposta">
+            <div class="ferramentas-resposta" aria-hidden="true">
+              <span><img src="img/letra.png" alt="" onerror="this.style.display='none'"></span>
+              <span><img src="img/emoji.png" alt="" onerror="this.style.display='none'">▾</span>
+              <span><img src="img/voiceclip.png" alt="" onerror="this.style.display='none'">Voice clip</span>
+              <span><img src="img/bg.png" alt="" onerror="this.style.display='none'">Backgrounds</span>
+            </div>
+            <p class="texto-resposta" id="texto-resposta">Clica no link para averiguar a situação</p>
+            <button type="button" class="btn-enviar" disabled>Enviar</button>
+          </div>
+        </div>
+
+        <aside class="avatares" aria-label="Participantes">
+          <div class="avatar"><img src="img/user.png" alt="" onerror="this.style.display='none'"><span>User123465</span></div>
+          <div class="avatar"><img src="img/user.png" alt="" onerror="this.style.display='none'"><span>Tu</span></div>
+        </aside>
+      </div>
+
+      <footer class="rodape-chat">
+        <marquee behavior="scroll" direction="left" scrollamount="4">Dica: Sempre que quiseres voltar ao menu principal, clica no X, no canto superior da tela</marquee>
+      </footer>
+    </section>
+  </main>
+  <script src="js/interacoes.js"></script>
+</body>
+</html>
